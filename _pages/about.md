@@ -13,15 +13,10 @@ redirect_from:
 ------
 
 <div style="font-size: 0.95em; line-height: 1.6; color: #334155;" markdown="1">
-I am a Postdoc Researcher at [TU Wien](https://www.tuwien.at/en/), Austria. Before that, I was a postdoc at the [University of Salerno](https://web.unisa.it/en/home), Italy, where I also did my PhD.
+From October 2024 to October 2026, I was a Postdoctoral Researcher at [TU Wien](https://www.tuwien.at/en/), Austria. There, my research focused on distributed deep learning training, with a focus on tuning and profiling multi-GPU communication.
 
-My research is in High-Performance Computing, with a focus on communication in large-scale HPC systems. During my PhD, I worked on optimizing MPI-level communication, looking at collective algorithms, network behavior, and how message passing can be made more efficient on modern interconnects and network topologies.
+Before joining TU Wien, I was a Postdoctoral Researcher at the [University of Salerno](https://web.unisa.it/en/home), Italy (May–October 2024), where I also received my Ph.D. in May 2024, supervised by Prof. [Biagio Cosenza](https://www.cosenza.eu/). During my time in Salerno, I worked on optimizing MPI communication in large-scale HPC systems, as well as network performance and energy-efficient computing.
 
-At TU Wien, my focus has shifted toward distributed deep learning. I work on GPU-GPU communication, profiling and tuning libraries like NCCL, and understanding where communication becomes a bottleneck in multi-GPU training.
-
-I also have experience in energy-efficient HPC, including techniques such as frequency scaling to reduce power consumption in modern GPUs.
-
-More broadly, I am interested in how HPC techniques can be applied to make large-scale AI training faster and more energy-efficient, and in parallelizing and accelerating scientific code from other domains.
 </div>
 
 Research Interests
@@ -66,32 +61,32 @@ Research Interests
 
   <div class="interest-card">
     <h4>High Performance Computing</h4>
-    <p>Accelerating compute-intensive workloads, such as Scientific workloads, through parallelization strategies targeting multi-core, multi-node, and GPU environments.</p>
+    <p>Accelerating compute-intensive workloads through parallelization across multi-core, multi-node, and GPU systems.</p>
   </div>
 
   <div class="interest-card">
-    <h4>System for AI</h4>
-    <p>Optimizing multi-GPU deep learning training by analyzing and profiling computation and communication phases, with a focus on tuning the NCCL communication layer to improve performance.</p>
+    <h4>Systems for AI</h4>
+    <p>Optimizing distributed deep learning training through performance analysis and GPU communication tuning.</p>
   </div>
 
   <div class="interest-card">
     <h4>HPC Interconnects & Topologies</h4>
-    <p>Profiling and optimizing high-speed interconnects (like InfiniBand and NVLink) and large-scale network topologies (such as Dragonfly+). Focused on tuning message-passing libraries (MPI, NCCL) to minimize latency and communication overhead.</p>
+    <p>Optimizing high-speed interconnects, network topologies, and communication libraries for HPC.</p>
   </div>
 
   <div class="interest-card">
     <h4>Energy-Efficient HPC</h4>
-    <p>Applying power-aware practices, such as frequency scaling, to optimize the performance-to-power ratio in HPC applications.</p>
+    <p>Improving HPC energy efficiency through power-aware optimization and frequency scaling.</p>
   </div>
 
   <div class="interest-card">
     <h4>Performance Analysis & Profiling</h4>
-    <p>Characterizing and analyzing the performance of parallel and distributed workloads to identify computational bottlenecks, understand system variability, and guide optimization strategies.</p>
+    <p>Identifying performance bottlenecks in parallel and distributed workloads.</p>
   </div>
 
   <div class="interest-card">
     <h4>Scientific Computing</h4>
-    <p>Developing, parallelizing, and accelerating applications for other fields of science to bring higher HPC performance to applied domains.</p>
+    <p>Developing, parallelizing, and accelerating scientific applications using HPC technologies.</p>
   </div>
 
 </div>
@@ -176,6 +171,7 @@ Recent Academic Service
 <div class="service-section">
   <div class="service-title">Program Committee</div>
   <div class="badge-group">
+    <a href="https://www.computingfrontiers.org/2027/" class="service-badge">CF 2027</a>
     <a href="https://indico.desy.de/event/50985/" class="service-badge">ISPDC 2026</a>
     <a href="https://www.computingfrontiers.org/2026/index.html" class="service-badge">CF 2026</a>
     <a href="https://icpp2025.sdsc.edu/program/organizing-committee" class="service-badge">ICPP 2025</a>
@@ -183,11 +179,6 @@ Recent Academic Service
     <a href="https://www.computingfrontiers.org/2025/orga.html" class="service-badge">CF 2025</a>
     <a href="https://www.itadata.it/2024/bighpc2024" class="service-badge">BigHPC 2024</a>
     <a href="https://www.benchcouncil.org/bench2024/committess.html" class="service-badge">Bench 2024</a>
-    <a href="https://ictai.computer.org/2023/committees/committee/" class="service-badge">ICTAI 2023</a>
-    <a href="https://csty2023.org/committee" class="service-badge">CSTY 2023</a>
-    <a href="http://www.iceccme.com/" class="service-badge">ICECCME 2023</a>
-    <a href="http://www.csaeconf.org" class="service-badge">CSAE 2022</a>
-    <a href="https://www.eccsit.org" class="service-badge">ECCSIT 2022</a>
   </div>
 </div>
 
@@ -204,6 +195,7 @@ Recent Academic Service
 <div class="service-section">
   <div class="service-title">Poster Committee</div>
   <div class="badge-group">
+    <a href="https://sca27.sc-asia.org/submit/call-for-posters/" class="service-badge">SC-Asia 2027</a>
     <a href="https://www.computingfrontiers.org/2024/index.html" class="service-badge">CF 2024</a>
   </div>
 </div>
@@ -221,11 +213,14 @@ Recent Academic Service
 <div class="service-section">
   <div class="service-title">Journal Review</div>
   <div class="badge-group">
+    <a href="https://www.sciencedirect.com/journal/journal-of-parallel-and-distributed-computing" class="service-badge">JPDC</a>
+    <a href="https://www.comsoc.org/publications/magazines/ieee-network" class="service-badge">IEEE Network</a>
+    <a href="https://www.sciencedirect.com/journal/performance-evaluation" class="service-badge">Performance Evaluation</a>
+    <a href="https://ietresearch.onlinelibrary.wiley.com/journal/1350911x" class="service-badge">Electronics Letters</a>
     <a href="https://www.sciencedirect.com/journal/future-generation-computer-systems" class="service-badge">FGCS</a>
     <a href="https://link.springer.com/journal/11227" class="service-badge">Journal of Supercomputing</a>
   </div>
 </div>
-
 -----
 
 <!-- Like many other Jekyll-based GitHub Pages templates, academicpages makes you separate the website's content from its form. The content & metadata of your website are in structured markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
