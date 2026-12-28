@@ -97,10 +97,27 @@ author_profile: true
 
 <div class="pub-item">
   <div class="pub-header">
+    <div class="pub-title">Orrery: Modeling and Simulation of GPU-direct MPI Communication with SimGrid</div>
+    <div class="pub-links">
+      <a href="http://majidsalimi.github.io/files/PMBS2026.pdf" class="pub-btn">PDF</a>
+      <a href="https://arxiv.org/abs/2610.18565" class="pub-btn">arXiv</a>
+      <a href="https://pmbs-workshop.github.io/abstract04.html" class="pub-btn">Workshop</a>
+      <a href="http://majidsalimi.github.io/files/PMBS2026.md" class="pub-btn">BibTeX</a>
+      <span class="__dimensions_badge_embed__" data-doi="10.48550/arXiv.2610.18565" data-style="small_rectangle"></span>
+    </div>
+  </div>
+  <div class="pub-authors">A. M. S. A. Belbeisi, A. Raoofy, J. Weidendorfer, and <strong>M. Salimi Beni</strong></div>
+  <div class="pub-venue">The 17th International Workshop on Performance Modeling, Benchmarking and Simulation of High Performance Computer Systems (PMBS), Short Paper, 2026.<span class="pub-acc-rate">Acc rate = 24%</span></div>
+</div>
+
+<div class="pub-item">
+  <div class="pub-header">
     <div class="pub-title">Where Did My NCCL Calls Go? A Profiler Comparison</div>
     <div class="pub-links">
       <a href="http://majidsalimi.github.io/files/PDSEC2026_ncclsee.pdf" class="pub-btn">PDF</a>
+      <a href="https://doi.org/10.1109/IPDPSW71298.2026.00076" class="pub-btn">DOI</a>  
       <a href="http://majidsalimi.github.io/files/PDSEC2026_ncclsee.md" class="pub-btn">BibTeX</a>
+      <span class="__dimensions_badge_embed__" data-doi="10.1109/IPDPSW71298.2026.00076" data-style="small_rectangle"></span>
     </div>
   </div>
   <div class="pub-authors">R. Laso, <strong>M. Salimi Beni</strong>, I. Vardas, S. Benkner, and S. Hunold</div>
